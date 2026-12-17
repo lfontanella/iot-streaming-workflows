@@ -27,6 +27,7 @@ Thumbs.db
 
 # Database-driven workflow credentials and generated data
 settings.json
+settings.yaml
 data_overall.sql
 local_data/
 *.sqlite
@@ -57,3 +58,5 @@ arduino_secrets.h
 # Excel files with real sensor/building mappings
 *.xlsx
 !*_template.xlsx
+
+

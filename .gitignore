@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment and credentials
+.env
+*.env
+secrets.*
+credentials.*
+config.private.*
+*.key
+*.pem
+
+# Temporary and system files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Database-driven workflow credentials and generated data
+settings.json
+data_overall.sql
+local_data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Blender backup files
+*.blend1
+*.blend2
+
+# Arduino / Azure credentials
+iot_configs.h
+arduino_secrets.h
+
+# IFC models and potentially sensitive building data
+*.ifc
+*.ifczip
+
+# Videos may contain sensitive paths, models or database information
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Excel files with real sensor/building mappings
+*.xlsx
+!*_template.xlsx

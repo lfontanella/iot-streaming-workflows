@@ -1,0 +1,30 @@
+# Settings for 02_FromSQLtoBlender_bSDD.py
+# Example file: save your own copy as settings.yaml in the same folder.
+#
+# All paths below are examples: replace "C:/path/to/project" with your own folder.
+# - Use forward slashes (/), also on Windows.
+# - A name without a folder (e.g. Styles.csv) refers to the folder of this file.
+
+# IFC model with the sensor properties and queries.
+# Used only if no model is already open in Bonsai.
+ifc_file_name: "C:/path/to/project/model/building_model.ifc"
+
+# Local SQLite database with the monitoring data.
+# Used when the ServerURI property in the IFC model is not a local file.
+data_file_name: "C:/path/to/project/data/monitoring_data.sql"
+
+# Workbook with the sheets Sensors, Styles and QUERIES.
+# At startup the script exports each sheet to a CSV file in the same folder,
+# so the three CSV files below must stay in the folder of the workbook.
+excel_file_name: "C:/path/to/project/config/sensors_and_styles.xlsx"
+sensors_file_name: "C:/path/to/project/config/Sensors.csv"
+styles_file_name: "C:/path/to/project/config/Styles.csv"
+# Used only if the IFC model contains no queries.
+queries_file_name: "C:/path/to/project/config/QUERIES.csv"
+
+# Time between two updates of the visualization, in seconds.
+refresh_interval: 20
+
+# bSDD dictionary and class that define the sensor properties.
+bsdd_dictionary_uri: "https://identifier.buildingsmart.org/uri/LIMlab/IoT/0.5"
+bsdd_class_code: "IoTc001"
